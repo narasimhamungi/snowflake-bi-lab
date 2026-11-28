@@ -8,3 +8,6 @@ cryptography>=42.0        # key-pair auth for the Snowflake connector
 # Tests
 pytest>=8.0
 duckdb>=1.0
+
+# One-page overview (scripts/build_overview.py)
+matplotlib>=3.8
