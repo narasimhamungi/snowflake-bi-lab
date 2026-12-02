@@ -1,6 +1,6 @@
 # Snowflake warehouse over the lakehouse gold layer
 
-[![CI](https://github.com/narasimhamungi/snowflake-bi-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/narasimhamungi/snowflake-bi-lab/actions/workflows/ci.yml)
+[![CI](https://github.com/narasimhamungi/snowflake-warehouse/actions/workflows/ci.yml/badge.svg)](https://github.com/narasimhamungi/snowflake-warehouse/actions/workflows/ci.yml)
 
 A cloud-warehouse layer on top of [marketdata-lakehouse](https://github.com/narasimhamungi/marketdata-lakehouse). The Postgres gold layer is exported, loaded into **Snowflake**, modelled in SQL and quality-checked in SQL, and the warehouse is treated as something to verify rather than just load: is the copy exact, are the keys intact, and can the cross-vendor reconciliation be reproduced inside it?
 
